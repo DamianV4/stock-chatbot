@@ -1,0 +1,5 @@
+Company,Ticker,TradingDays,StartDate,BeginningPrice,EndDate,EndingPrice,YearSimpleReturn,AnnualizedVolatility_DailyReturns,StdevClose_x_sqrt252
+NVIDIA,NVDA,242,2026-01-02,188.85,2026-12-17,137.77,-0.2705,0.5569,397.07
+Apple,AAPL,242,2026-01-02,271.01,2026-12-17,328.73,0.213,0.2573,542.33
+Microsoft,MSFT,242,2026-01-02,472.94,2026-12-17,439.2,-0.0713,0.3573,857.13
+Meta,META,242,2026-01-02,650.41,2026-12-17,703.8,0.0821,0.4434,782.4
